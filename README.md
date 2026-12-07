@@ -1,4 +1,4 @@
-# Kaveri Spice — Heritage South Indian & Coastal Craft Kitchen
+# Heisenberg Restaurant — Heritage South Indian & Coastal Craft Kitchen
 
 A complete, responsive, mobile-first restaurant website built with semantic **HTML5**, **CSS3** (custom properties, CSS Grid/Flexbox, light/dark mode, print stylesheet), and modular **Vanilla JavaScript** — featuring an interactive filterable menu, persistent shopping cart, GST billing, Razorpay Test Mode integration, and downloadable PDF invoices.
 
@@ -79,7 +79,7 @@ Open `js/config.js`:
    ```js
    payment: {
      razorpayKeyId: "rzp_test_YOUR_KEY_HERE",
-     merchantName: "Kaveri Spice Hospitality Pvt. Ltd.",
+     merchantName: "Heisenberg Restaurant Hospitality Pvt. Ltd.",
      themeColor: "#B84A27",
    }
    ```

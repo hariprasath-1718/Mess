@@ -1,5 +1,5 @@
 /**
- * Kaveri Spice â€” Menu, Specials, Gallery & Reviews Data
+ * Heisenberg Restaurant — Menu, Specials, Gallery & Reviews Data
  * ---------------------------------------------------------------------------
  * Edit prices, descriptions, spice levels, or add new dishes here.
  * Spice levels: 1 = Mild, 2 = Medium, 3 = Hot
@@ -524,11 +524,11 @@ window.SPECIAL_OFFERS = [
   {
     id: "sp-2",
     badge: "Limited Time Offer",
-    title: "Flat â‚¹150 Off Family Feast Orders",
+    title: "Flat ₹150 Off Family Feast Orders",
     subtitle: "Use Code FEAST150",
     description:
-      "Planning dinner for the table or home? Enjoy â‚¹150 instant savings on orders above â‚¹899 across biryanis, curries, and coastal grills.",
-    tag: "Save â‚¹150",
+      "Planning dinner for the table or home? Enjoy ₹150 instant savings on orders above ₹899 across biryanis, curries, and coastal grills.",
+    tag: "Save ₹150",
     couponCode: "FEAST150",
     menuItemId: "br-2",
     image: "images/biryani-dum.jpg",
@@ -622,7 +622,7 @@ window.REVIEWS_DATA = [
   {
     id: "rev-1",
     name: "Ananya Krishnan",
-    role: "Local Guide â€¢ Indiranagar",
+    role: "Local Guide • Indiranagar",
     rating: 5,
     dish: "Kundapur Chicken Ghee Roast & Palappam",
     date: "2 days ago",
@@ -632,17 +632,17 @@ window.REVIEWS_DATA = [
   {
     id: "rev-2",
     name: "Vikramaditya Nair",
-    role: "Food Blogger â€¢ Koramangala",
+    role: "Food Blogger • Koramangala",
     rating: 5,
     dish: "Alleppey Fish Moilee & Elaneer Payasam",
     date: "1 week ago",
     quote:
-      "The Alleppey Fish Moilee tasted just like my grandmother's kitchen in Kochi â€” creamy first-press coconut milk and fresh seer fish. Finish with Elaneer Payasam!",
+      "The Alleppey Fish Moilee tasted just like my grandmother's kitchen in Kochi — creamy first-press coconut milk and fresh seer fish. Finish with Elaneer Payasam!",
   },
   {
     id: "rev-3",
     name: "Meera Deshmukh",
-    role: "Verified Diner â€¢ Sadashivanagar",
+    role: "Verified Diner • Sadashivanagar",
     rating: 5,
     dish: "Paneer 65 & Subz Jackfruit Biryani",
     date: "2 weeks ago",
@@ -667,6 +667,6 @@ window.REVIEWS_DATA = [
     dish: "Ghee Karam Dosa & Medu Vada Platter",
     date: "1 month ago",
     quote:
-      "Ordered Sunday breakfast delivery to Domlur â€” arrived piping hot in 28 minutes with spill-proof chutney jars. The Ghee Karam Dosa stayed wonderfully crisp.",
+      "Ordered Sunday breakfast delivery to Domlur — arrived piping hot in 28 minutes with spill-proof chutney jars. The Ghee Karam Dosa stayed wonderfully crisp.",
   },
 ];

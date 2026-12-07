@@ -1,18 +1,18 @@
 /**
- * Kaveri Spice — Global Configuration
+ * Heisenberg Restaurant — Global Configuration
  * ---------------------------------------------------------------------------
  * Edit restaurant details, tax rates, coupon codes, and Razorpay keys here.
  */
 
 window.RESTAURANT_CONFIG = {
   brand: {
-    name: "Kaveri Spice",
+    name: "Heisenberg Restaurant",
     tagline: "Heritage South Indian & Coastal Craft Kitchen",
     city: "Bengaluru",
     established: 2016,
     phone: "+91 80 4123 7890",
     whatsapp: "+91 98450 67210",
-    email: "hello@kaverispice.in",
+    email: "hello@heisenbergrestaurant.in",
     address: "42, 12th Main Road, HAL 2nd Stage, Indiranagar, Bengaluru, Karnataka 560038",
     gstin: "29AAACK8429L1Z5",
     fssai: "11223344000567",
@@ -86,7 +86,7 @@ window.RESTAURANT_CONFIG = {
    */
   payment: {
     razorpayKeyId: "", // e.g. "rzp_test_1DP5mmOlF5G5ag"
-    merchantName: "Kaveri Spice Hospitality Pvt. Ltd.",
+    merchantName: "Heisenberg Restaurant Hospitality Pvt. Ltd.",
     themeColor: "#B84A27",
   },
 };

@@ -1,5 +1,5 @@
 /**
- * Kaveri Spice — Main Application Script
+ * Heisenberg Restaurant — Main Application Script
  * ---------------------------------------------------------------------------
  * Handles theme toggling, specials carousel, interactive menu filtering,
  * localStorage cart persistence, checkout billing, Razorpay Test Mode flow,
@@ -18,8 +18,8 @@
   const REVIEWS = window.REVIEWS_DATA || [];
 
   const STORAGE_KEYS = {
-    CART: "kaveri_spice_cart_v1",
-    THEME: "kaveri_spice_theme_v1",
+    CART: "heisenberg_restaurant_cart_v1",
+    THEME: "heisenberg_restaurant_theme_v1",
   };
 
   // =========================================================================
@@ -1056,7 +1056,7 @@
   function buildOrderRecord(customer, bill, paymentInfo) {
     const now = new Date();
     const orderNum = String(Math.floor(1000 + Math.random() * 9000));
-    const orderId = `KS-${now.getFullYear()}-${orderNum}`;
+    const orderId = `HR-${now.getFullYear()}-${orderNum}`;
     return {
       orderId,
       createdAt: now,
@@ -1332,7 +1332,7 @@
       { align: "center" }
     );
 
-    doc.save(`Kaveri-Spice-Invoice-${order.orderId}.pdf`);
+    doc.save(`Heisenberg-Restaurant-Invoice-${order.orderId}.pdf`);
     showToast("Invoice PDF downloaded!");
   }
 
@@ -1344,7 +1344,7 @@
         amount: Math.round(bill.grandTotal * 100), // in paise
         currency: "INR",
         name: CFG.payment.merchantName,
-        description: "Kaveri Spice Food Order",
+        description: "Heisenberg Restaurant Food Order",
         prefill: {
           name: customer.name,
           email: customer.email,
@@ -1677,7 +1677,7 @@
 
       if (!isValid) return;
 
-      const refId = `KS-TBL-${Math.floor(1000 + Math.random() * 9000)}`;
+      const refId = `HR-TBL-${Math.floor(1000 + Math.random() * 9000)}`;
       const summary = document.getElementById("reservation-summary-text");
       const refEl = document.getElementById("reservation-ref-id");
       if (summary) {
